@@ -1,4 +1,4 @@
 python-dotenv
 openai
-langcahin
+langchain
 langchain-openai
